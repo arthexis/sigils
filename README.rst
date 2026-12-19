@@ -14,8 +14,11 @@ and command-line interface remain named ``sigils``, so existing imports and
 runtime usage are unchanged.
 
 Any Python object can be provided as explicit context, including nested
-dictionaries, lists, and functions. Sigils supports Python 3.11 and newer and
-uses the standard-library ``tomllib`` module for TOML support.
+dictionaries, lists, and functions. Sigils supports Python 3.10 and newer. TOML support uses ``tomli`` on Python
+3.10 and the standard-library ``tomllib`` module on Python 3.11 and newer.
+
+Routine CI tests Python 3.10, 3.11 and 3.12. The manually dispatched Python
+Forward Compatibility workflow and new-release validation test Python 3.13.
 
 Optional features can be installed individually or together:
 
